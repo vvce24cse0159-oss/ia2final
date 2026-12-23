@@ -2,7 +2,8 @@ pipeline {
     agent any
 
     environment {
-      PYTHON="C:\\Users\\STUDENT\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe"
+      PYTHON="C:\\Users\\STUDENT\\AppData\\Local\\Programs\\Python\\Python313\\python.exe" 
+        DOCKER="C:\Users\STUDENT\AppData\Local\Programs\DockerDesktop\resources\bin\docker.exe"
         REGISTRY = "localhost:5000"
         IMAGE_NAME = "abh-app"
     }
@@ -16,7 +17,7 @@ pipeline {
 
         stage('2. Application Build & Test') {
             steps {
-               bat "C:\\Users\\STUDENT\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe"
+               bat "C:\\Users\\STUDENT\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"
             }
         }
 
